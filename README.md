@@ -10,7 +10,7 @@
 
 <br />
 
-<!-- Unified Social & Views Bar -->
+<!-- Unified Social Bar -->
 <p align="center">
   <a href="https://github.com/Chims47">
     <img src="https://img.shields.io/badge/GitHub-Chims47-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA&labelColor=27272A" alt="GitHub" />
@@ -21,7 +21,6 @@
   <a href="mailto:jincheng0903@gmail.com">
     <img src="https://img.shields.io/badge/Email-jincheng0903@gmail.com-18181B?style=for-the-badge&logo=gmail&logoColor=3B82F6&labelColor=27272A" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Chims47&color=2563EB&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 </div>
@@ -34,7 +33,7 @@ I'm **Jin (Chims)** — a Computer Science student learning by shipping real web
 
 - Contributed accounting modules (**Account Ledger, Chart of Accounts, Parties CRUD, Settings**) and a **Python/FastAPI** calculation service to **Cashlytics**.
 - Built an interactive **D3.js** data story and dashboard backed by a **KNIME** data pipeline.
-- Experimenting with code-driven & AI-assisted video workflows using **HyperFrames**, **Remotion**, and **Video Shotcraft**.
+- Experimenting with code-driven & AI-assisted video workflows using **HyperFrames**, **Remotion**, **Video Shotcraft**, and **ElevenLabs Voice Clone**.
 - Currently working on **[Budget-Manager](https://github.com/Chims47/Budget-Manager)** to track monthly expenses using SMS/message transaction proofs.
 
 ---
@@ -76,9 +75,9 @@ I'm **Jin (Chims)** — a Computer Science student learning by shipping real web
       <br />
       <strong>Programmatic &amp; AI Video</strong> &nbsp;<code>Creative</code>
       <br /><br />
-      Building motion graphics, explainers, and short-form video workflows directly with code and AI tooling.
+      Building motion graphics, explainers, and short-form video workflows with code, AI tooling, and custom AI voiceovers.
       <br /><br />
-      <code>HyperFrames</code> <code>Remotion</code> <code>Video Shotcraft</code>
+      <code>HyperFrames</code> <code>Remotion</code> <code>Video Shotcraft</code> <code>ElevenLabs Voice Clone</code>
       <br /><br />
     </td>
   </tr>
@@ -116,6 +115,7 @@ I'm **Jin (Chims)** — a Computer Science student learning by shipping real web
   <img src="https://img.shields.io/badge/HyperFrames-2563EB?style=for-the-badge&logo=html5&logoColor=FAFAFA&labelColor=18181B" alt="HyperFrames" />
   <img src="https://img.shields.io/badge/Remotion-2563EB?style=for-the-badge&logo=react&logoColor=FAFAFA&labelColor=18181B" alt="Remotion" />
   <img src="https://img.shields.io/badge/Video_Shotcraft-2563EB?style=for-the-badge&logo=youtube&logoColor=FAFAFA&labelColor=18181B" alt="Video Shotcraft" />
+  <img src="https://img.shields.io/badge/ElevenLabs_Voice_Clone-2563EB?style=for-the-badge&logo=elevenlabs&logoColor=FAFAFA&labelColor=18181B" alt="ElevenLabs Voice Clone" />
   <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA" alt="GitHub" />
 </p>
