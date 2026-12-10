@@ -1,25 +1,27 @@
 <div align="center">
 
 <!-- Hero Banner (Monochrome Zinc -> Electric Blue) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,100:2563EB&height=210&section=header&text=Jin%20%2F%20Chims&fontSize=52&fontColor=FAFAFA&fontAlignY=38&desc=Web%20Apps%20%E2%80%A2%20Data%20Visualisation%20%E2%80%A2%20Programmatic%20Video&descSize=16&descColor=CBD5E1&descAlignY=62&animation=fadeIn" width="100%" alt="Jin / Chims Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,100:2563EB&height=210&section=header&text=Chong%20Jin%20Cheng&fontSize=48&fontColor=FAFAFA&fontAlignY=38&desc=CS%20(Cybersecurity)%20%E2%80%A2%20App%20Security%20%E2%80%A2%20Web%20%26%20AI%20Video&descSize=16&descColor=CBD5E1&descAlignY=62&animation=fadeIn" width="100%" alt="Chong Jin Cheng Header Banner" />
 
 <!-- Animated Subtitle in Space Grotesk -->
 <a href="https://github.com/Chims47">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=640&height=42&lines=Hey%2C+I'm+Jin+(Chims);Learning+by+building+real+projects;Web+Apps+%2B+D3.js+Data+Stories+%2B+AI+Video" alt="Typing Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=700&height=42&lines=Hey%2C+I'm+Jin+(Chims)+%E2%80%94+CS+(Cybersecurity)+%40+Swinburne;AppSec+(RBAC+%2F+PostgreSQL+RLS)%2C+Networking+%26+Web+Apps;Seeking+Cybersecurity+%2F+IT+Security+Internship+(Jan+2027)" alt="Typing Subtitle" />
 </a>
 
 <br />
 
-<!-- Unified Social Bar -->
+<!-- Unified Social Bar (Curved Corners) -->
 <p align="center">
   <a href="https://github.com/Chims47">
-    <img src="https://img.shields.io/badge/GitHub-Chims47-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA&labelColor=27272A" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Chims47-18181B?style=flat&logo=github&logoColor=FAFAFA&labelColor=27272A" height="28" alt="GitHub" />
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/chong-jin-cheng-4641a8271/">
-    <img src="https://img.shields.io/badge/LinkedIn-Chong_Jin_Cheng-2563EB?style=for-the-badge&logo=linkedin&logoColor=FAFAFA&labelColor=18181B" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Chong_Jin_Cheng-2563EB?style=flat&logo=linkedin&logoColor=FAFAFA&labelColor=18181B" height="28" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="mailto:jincheng0903@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jincheng0903@gmail.com-18181B?style=for-the-badge&logo=gmail&logoColor=3B82F6&labelColor=27272A" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-jincheng0903@gmail.com-18181B?style=flat&logo=gmail&logoColor=3B82F6&labelColor=27272A" height="28" alt="Email" />
   </a>
 </p>
 
@@ -29,12 +31,11 @@
 
 ### ABOUT
 
-I'm **Jin (Chims)** — a Computer Science student learning by shipping real web apps, interactive data visualisations, and programmatic videos.
+I'm **Chong Jin Cheng (Jin / Chims)** — a final-year **Computer Science (Cybersecurity)** undergraduate at **Swinburne University of Technology**, based in **Petaling Jaya, Malaysia**, and **available for a Cybersecurity / IT Security internship from 7 January 2027**.
 
-- Contributed accounting modules (**Account Ledger, Chart of Accounts, Parties CRUD, Settings**) and a **Python/FastAPI** calculation service to **Cashlytics**.
-- Built an interactive **D3.js** data story and dashboard backed by a **KNIME** data pipeline.
-- Experimenting with code-driven & AI-assisted video workflows using **HyperFrames**, **Remotion**, **Video Shotcraft**, and **ElevenLabs Voice Clone**.
-- Currently working on **[Budget-Manager](https://github.com/Chims47/Budget-Manager)** to track monthly expenses using SMS/message transaction proofs.
+- **Corporate IT Security:** Previously interned at **LBS Bina Holdings**, deploying **Endpoint Detection and Response (EDR)** across departments, supporting Active Directory, and researching incident response & patch management.
+- **Application Security & Engineering:** Implemented **RBAC**, **PostgreSQL Row-Level Security (RLS)**, audit logging, and a **Python/FastAPI** calculation service for **Cashlytics** — cutting ledger load times from **7.71s to 3–4s**.
+- **Data & Creative Tooling:** Built an interactive **D3.js** road-crash data story with **KNIME**, and produced AI-assisted product demo videos using **HyperFrames**, **Remotion**, **Video Shotcraft**, and **ElevenLabs Voice Clone**.
 
 ---
 
@@ -44,38 +45,40 @@ I'm **Jin (Chims)** — a Computer Science student learning by shipping real web
   <tr>
     <td width="50%" valign="top">
       <br />
-      <strong>Cashlytics</strong> &nbsp;<code>Private</code>
+      <strong>Cashlytics</strong> &nbsp;<code>Private</code> &nbsp;<code>Best Poster 2026</code>
       <br /><br />
-      Multi-tenant financial management platform for Malaysian businesses. Worked on the Account Ledger, Chart of Accounts, Parties CRUD, Settings, RBAC &amp; SQL migrations, plus a standalone Python calculation service.
+      Multi-tenant SME finance platform (Final Year Project). Implemented <strong>RBAC &amp; PostgreSQL RLS</strong>, cross-tenant &amp; JWT API authorisation testing, Account Ledger, Parties CRUD, audit logging, and a Python/FastAPI calc service — reducing ledger load times from <strong>7.71s to 3–4s</strong>. Also produced product demo videos with HyperFrames &amp; ElevenLabs.
       <br /><br />
-      <code>React</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>FastAPI</code>
+      <code>React</code> <code>Node.js</code> <code>Express</code> <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>NeonDB</code>
       <br /><br />
     </td>
     <td width="50%" valign="top">
       <br />
-      <strong><a href="https://github.com/j21034504-Jin/COS30045_Group29">Not Just Fatalities</a></strong> &nbsp;<code>Public</code>
+      <strong>Security, Forensics &amp; Cloud</strong> &nbsp;<code>Academic</code>
       <br /><br />
-      Six-page interactive data story and filterable dashboard analysing Australian road crash hospitalisations (2011–2021), featuring state maps, light/dark themes, and a guided tour.
+      <strong>Mobile Digital Forensics:</strong> Acquired forensic images &amp; examined Android file systems, Bluetooth logs, and browser cache.<br />
+      <strong>AWS Architecture Planning:</strong> Designed a Multi-AZ VPC architecture (private subnets, NAT Gateway, ALB, Auto Scaling, EC2, RDS, S3, Lambda, IAM).<br />
+      <strong>BYOD &amp; SETA:</strong> Industry-linked risk &amp; DLP/MDM action plan.
       <br /><br />
-      <code>D3.js v7</code> <code>JavaScript</code> <code>HTML/CSS</code> <code>KNIME</code>
+      <code>Belkasoft</code> <code>ADB</code> <code>Logcat</code> <code>AWS VPC/IAM</code> <code>Wireshark</code> <code>Nmap</code>
       <br /><br />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <br />
-      <strong><a href="https://github.com/Chims47/Budget-Manager">Budget-Manager</a></strong> &nbsp;<code>WIP</code>
+      <strong><a href="https://github.com/j21034504-Jin/COS30045_Group29">Not Just Fatalities</a></strong> &nbsp;<code>Public</code>
       <br /><br />
-      Personal monthly budget and expense manager designed to capture transaction proofs from SMS and messages.
+      Six-page interactive data story and filterable dashboard analysing Australian road crash hospitalisations (2011–2021), featuring state maps, light/dark theme toggle, and a guided tour.
       <br /><br />
-      <code>In Development</code>
+      <code>D3.js v7</code> <code>JavaScript</code> <code>HTML/CSS</code> <code>KNIME</code>
       <br /><br />
     </td>
     <td width="50%" valign="top">
       <br />
-      <strong>Programmatic &amp; AI Video</strong> &nbsp;<code>Creative</code>
+      <strong><a href="https://github.com/Chims47/Budget-Manager">Budget-Manager</a> &amp; AI Video</strong> &nbsp;<code>WIP</code> &nbsp;<code>Creative</code>
       <br /><br />
-      Building motion graphics, explainers, and short-form video workflows with code, AI tooling, and custom AI voiceovers.
+      Building a monthly expense tracker capturing transaction proofs from SMS/messages, alongside programmatic &amp; AI-assisted video workflows with custom voiceovers.
       <br /><br />
       <code>HyperFrames</code> <code>Remotion</code> <code>Video Shotcraft</code> <code>ElevenLabs Voice Clone</code>
       <br /><br />
@@ -85,39 +88,51 @@ I'm **Jin (Chims)** — a Computer Science student learning by shipping real web
 
 ---
 
-### STACK & TOOLS
+### CERTIFICATIONS &amp; ACHIEVEMENTS
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <br />
+      <strong>Certifications &amp; Training</strong>
+      <br /><br />
+      &bull; <strong>Cisco CCNA:</strong> Enterprise Networking, Security, and Automation <em>(Aug 2026)</em><br />
+      &bull; <strong>Cisco CCNA:</strong> Switching, Routing, and Wireless Essentials <em>(Aug 2026)</em><br />
+      &bull; <strong>Cybersecurity Joint Certificate Programme</strong> — INTI &times; LGMS <em>(Aug 2024)</em>
+      <br /><br />
+    </td>
+    <td width="50%" valign="top">
+      <br />
+      <strong>Awards &amp; Experience</strong>
+      <br /><br />
+      &bull; <strong>Best Poster Award</strong> — Cashlytics, FYP Trade Show 2026<br />
+      &bull; <strong>1st Runner-Up</strong> — AWS&ndash;INTI Ideathon 2025 <em>(Team CTRL-C)</em><br />
+      &bull; <strong>IT Support Intern</strong> — LBS Bina Holdings <em>(EDR, Active Directory, Incident Response)</em>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+
+---
+
+### STACK &amp; TOOLS
 
 <div align="center">
 
-<!-- Languages -->
+<!-- Core Stack (Curved Square Icons, 2x8 Grid) -->
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=for-the-badge&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-18181B?style=for-the-badge&logo=css3&logoColor=38BDF8" alt="CSS3" />
+  <img src="https://skillicons.dev/icons?i=js,py,postgres,react,vite,tailwind,nodejs,express,fastapi,d3,aws,linux,powershell,postman,git,github&theme=dark&perline=8" alt="Core Tech Stack" />
 </p>
 
-<!-- Frontend, Backend & Data -->
+<!-- Security, Analytics & AI Video (Curved Badges) -->
 <p>
-  <img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-18181B?style=for-the-badge&logo=vite&logoColor=A78BFA" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/D3.js-18181B?style=for-the-badge&logo=d3dotjs&logoColor=F9A03C" alt="D3.js" />
-  <img src="https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-18181B?style=for-the-badge&logo=express&logoColor=FAFAFA" alt="Express" />
-  <img src="https://img.shields.io/badge/FastAPI-18181B?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/KNIME-18181B?style=for-the-badge&logo=knime&logoColor=FFD800" alt="KNIME" />
-</p>
-
-<!-- Video Creation & Workflow -->
-<p>
-  <img src="https://img.shields.io/badge/HyperFrames-2563EB?style=for-the-badge&logo=html5&logoColor=FAFAFA&labelColor=18181B" alt="HyperFrames" />
-  <img src="https://img.shields.io/badge/Remotion-2563EB?style=for-the-badge&logo=react&logoColor=FAFAFA&labelColor=18181B" alt="Remotion" />
-  <img src="https://img.shields.io/badge/Video_Shotcraft-2563EB?style=for-the-badge&logo=youtube&logoColor=FAFAFA&labelColor=18181B" alt="Video Shotcraft" />
-  <img src="https://img.shields.io/badge/ElevenLabs_Voice_Clone-2563EB?style=for-the-badge&logo=elevenlabs&logoColor=FAFAFA&labelColor=18181B" alt="ElevenLabs Voice Clone" />
-  <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Cisco-18181B?style=flat&logo=cisco&logoColor=1BA0D7" height="26" alt="Cisco" />
+  <img src="https://img.shields.io/badge/Wireshark-18181B?style=flat&logo=wireshark&logoColor=1679A7" height="26" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/KNIME-18181B?style=flat&logo=knime&logoColor=FFD800" height="26" alt="KNIME" />
+  <img src="https://img.shields.io/badge/HyperFrames-2563EB?style=flat&logo=html5&logoColor=FAFAFA&labelColor=18181B" height="26" alt="HyperFrames" />
+  <img src="https://img.shields.io/badge/Remotion-2563EB?style=flat&logo=react&logoColor=FAFAFA&labelColor=18181B" height="26" alt="Remotion" />
+  <img src="https://img.shields.io/badge/Video_Shotcraft-2563EB?style=flat&logo=youtube&logoColor=FAFAFA&labelColor=18181B" height="26" alt="Video Shotcraft" />
+  <img src="https://img.shields.io/badge/ElevenLabs_Voice_Clone-2563EB?style=flat&logo=elevenlabs&logoColor=FAFAFA&labelColor=18181B" height="26" alt="ElevenLabs Voice Clone" />
 </p>
 
 </div>
