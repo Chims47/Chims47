@@ -10,17 +10,18 @@
 
 <br />
 
-<!-- Unified Social Bar (update LinkedIn URL or remove if unused) -->
+<!-- Unified Social & Views Bar -->
 <p align="center">
   <a href="https://github.com/Chims47">
     <img src="https://img.shields.io/badge/GitHub-Chims47-18181B?style=for-the-badge&logo=github&logoColor=FAFAFA&labelColor=27272A" alt="GitHub" />
   </a>
-  <a href="https://linkedin.com/in/your-linkedin">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=FAFAFA&labelColor=18181B" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/chong-jin-cheng-4641a8271/">
+    <img src="https://img.shields.io/badge/LinkedIn-Chong_Jin_Cheng-2563EB?style=for-the-badge&logo=linkedin&logoColor=FAFAFA&labelColor=18181B" alt="LinkedIn" />
   </a>
   <a href="mailto:jincheng0903@gmail.com">
     <img src="https://img.shields.io/badge/Email-jincheng0903@gmail.com-18181B?style=for-the-badge&logo=gmail&logoColor=3B82F6&labelColor=27272A" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=Chims47&color=2563EB&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
 </div>
@@ -126,20 +127,18 @@ I'm **Jin (Chims)** — a Computer Science student learning by shipping real web
 ### ACTIVITY
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chims47&show_icons=true&include_all_commits=true&count_private=true&bg_color=18181B&title_color=60A5FA&icon_color=2563EB&text_color=E4E4E7&border_color=27272A" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chims47&layout=compact&langs_count=6&bg_color=18181B&title_color=60A5FA&text_color=E4E4E7&border_color=27272A" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Chims47&theme=tokyonight" width="100%" alt="Profile Details" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Chims47&theme=tokyonight" height="175" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Chims47&theme=tokyonight" height="175" alt="Repos per Language" />
 </div>
 
 <br />
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Chims47&background=18181B&border=27272A&ring=2563EB&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=E4E4E7&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=A1A1AA" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chims47&bg_color=18181B&color=E4E4E7&line=2563EB&point=60A5FA&area=true&area_color=2563EB&hide_border=false&custom_title=Contribution%20Graph" alt="Activity Graph" />
 </div>
 
 <br />
