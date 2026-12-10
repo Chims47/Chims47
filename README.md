@@ -1,28 +1,18 @@
 <div align="center">
 
 <!-- Hero Banner (Monochrome Zinc -> Electric Blue) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,100:2563EB&height=210&section=header&text=Chong%20Jin%20Cheng&fontSize=48&fontColor=FAFAFA&fontAlignY=38&desc=CS%20(Cybersecurity)%20%E2%80%A2%20App%20Security%20%E2%80%A2%20Web%20%26%20AI%20Video&descSize=16&descColor=CBD5E1&descAlignY=62&animation=fadeIn" width="100%" alt="Chong Jin Cheng Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,100:2563EB&height=210&section=header&text=Chong%20Jin%20Cheng&fontSize=48&fontColor=FAFAFA&fontAlignY=38&desc=CS%20(Cybersecurity)%20%E2%80%A2%20App%20Security%20%E2%80%A2%20Web%20%2B%20AI%20Video&descSize=16&descColor=CBD5E1&descAlignY=62&animation=fadeIn" width="100%" alt="Chong Jin Cheng Header Banner" />
 
 <!-- Animated Subtitle in Space Grotesk -->
-<a href="https://github.com/Chims47">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=700&height=42&lines=Hey%2C+I'm+Jin+(Chims)+%E2%80%94+CS+(Cybersecurity)+%40+Swinburne;AppSec+(RBAC+%2F+PostgreSQL+RLS)%2C+Networking+%26+Web+Apps;Seeking+Cybersecurity+%2F+IT+Security+Internship+(Jan+2027)" alt="Typing Subtitle" />
-</a>
+<a href="https://github.com/Chims47"><img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=19&duration=3200&pause=1000&color=2563EB&center=true&vCenter=true&width=700&height=42&lines=Hey%2C+I'm+Jin+(Chims)+%E2%80%94+CS+(Cybersecurity)+%40+Swinburne;AppSec+(RBAC+%2F+PostgreSQL+RLS)%2C+Networking+%26+Web+Apps;Seeking+Cybersecurity+%2F+IT+Security+Internship+(Jan+2027)" alt="Typing Subtitle" /></a>
 
 <br />
 
 <!-- Unified Social Bar (Curved Corners) -->
 <p align="center">
-  <a href="https://github.com/Chims47">
-    <img src="https://img.shields.io/badge/GitHub-Chims47-18181B?style=flat&logo=github&logoColor=FAFAFA&labelColor=27272A" height="28" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/chong-jin-cheng-4641a8271/">
-    <img src="https://img.shields.io/badge/LinkedIn-Chong_Jin_Cheng-2563EB?style=flat&logo=linkedin&logoColor=FAFAFA&labelColor=18181B" height="28" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:jincheng0903@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jincheng0903@gmail.com-18181B?style=flat&logo=gmail&logoColor=3B82F6&labelColor=27272A" height="28" alt="Email" />
-  </a>
+  <a href="https://github.com/Chims47"><img src="https://img.shields.io/badge/GitHub-Chims47-18181B?style=flat&logo=github&logoColor=FAFAFA&labelColor=27272A" height="28" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/chong-jin-cheng-4641a8271/"><img src="https://img.shields.io/badge/LinkedIn-Chong_Jin_Cheng-2563EB?style=flat&logo=linkedin&logoColor=FAFAFA&labelColor=18181B" height="28" alt="LinkedIn" /></a>
+  <a href="mailto:jincheng0903@gmail.com"><img src="https://img.shields.io/badge/Email-jincheng0903@gmail.com-18181B?style=flat&logo=gmail&logoColor=3B82F6&labelColor=27272A" height="28" alt="Email" /></a>
 </p>
 
 </div>
